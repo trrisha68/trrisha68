@@ -92,7 +92,7 @@
 </div>
 
 <p align="center">
-  Readme file: <a href="https://dev-by-trisha.github.io/trrisha68/">Click Me!</a>
+  Readme file: <a href="https://trrisha68.github.io/trrisha68/">Click Me!</a>
 </p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&reversal=true&color=gradient" />
