@@ -76,7 +76,7 @@
 
 | Project | Description |
 |---------|-------------|
-| 🎮 [Rock Paper Scissors] | JavaScript-based interactive game |
+| 🎮 [Rock Paper Scissors](https://github.com/trrisha68) | JavaScript-based interactive game |
 | ❌ [Tic Tac Toe](https://github.com/trrisha68) | Beginner-level JavaScript game |
 | 🌐 [Portfolio Website](https://trrisha68.github.io/My_Portfolio/) | Personal developer portfolio |
 | 🛒 [E-Commerce UI](https://github.com/trrisha68) | Responsive e-commerce website |
