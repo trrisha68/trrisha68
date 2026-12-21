@@ -4,7 +4,7 @@
   <img src="https://visitor-badge.laobi.icu/badge?page_id=trisha-developer.trisha-developer&left_color=hotpink&right_color=darkred&left_text=Viewers%20" />
   <br>
   <h3>Hi, I'M Trisha🌸</h3>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F75C9E&center=true&vCenter=true&width=435&lines=BCA+Student;Learning+PHP+%26+Backend;Building+practical+projects" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F75C9E&center=true&vCenter=true&width=435&lines=Full+Stack+Developer;Learning+PHP+%26+Backend;Building+practical+projects" />
 
   <h1></h1>
   <b><h3 align="left">Software Developer</h3></b>
